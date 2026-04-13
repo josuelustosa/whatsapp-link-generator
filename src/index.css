@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --surface-canvas: #080808; /* fundo principal */
+  --surface-default: #101010; /* cards e superficies */
+  --surface-elevated: #1a1a1a; /* hover, modais */
+  --content-primary: #f2f2ee; /* texto principal */
+  --content-muted: #696969; /* subtitulos, labels */
+  --line-default: #222220; /* bordas e divisores */
+  --brand-accent: #fe6526; /* CTAs, destaques, cursor */
+  --elevation-surface:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --font-body: "Roboto", sans-serif;
+  --font-display: "Roboto Mono", monospace;
+}
+
+@theme {
+  --color-background: var(--surface-canvas);
+  --color-foreground: var(--content-primary);
+  --color-surface: var(--surface-default);
+  --color-elevated: var(--surface-elevated);
+  --color-muted: var(--content-muted);
+  --color-border: var(--line-default);
+  --color-accent: var(--brand-accent);
+  --shadow-surface: var(--elevation-surface);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-display);
+}
